@@ -13,11 +13,13 @@ or the `a11` CLI.
 
 ## Before you start
 
-1. Create a project and an API key at https://app.a11.tech.
+1. Create a project at https://app.a11.tech/create-project and choose
+   **Local development**. Under **Your local dev key**, download its `.env` file.
 2. Install the A11 CLI (instructions: https://a11.tech/#agents).
-3. Run `a11 init` in your project folder. It saves the project's key to
-   `.a11/.env` (and your system keychain). In Claude Code it also registers the
-   A11 MCP server; in Codex the agent reads the Cookbook with the `a11` CLI.
+3. Run `a11 init` in your project folder and select the `.env` file to connect
+   your project. It saves the project's key to `.a11/.env` (and your system
+   keychain). In Claude Code it also registers the A11 MCP server; in Codex
+   the agent reads the Cookbook with the `a11` CLI.
    Each project has its own key, so the plugin asks for none.
 
 ## What it runs, reads and sends
